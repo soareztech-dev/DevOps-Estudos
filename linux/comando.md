@@ -5,3 +5,4 @@ cp - copia
 mv - move renomeia
 rm - remove sem lixeira
 ls -l - permissoes r ler w escrever x executar
+chmod muda permissao: u dono g grupo o outros, r ler w escrever x executar, + adiciona - tira
