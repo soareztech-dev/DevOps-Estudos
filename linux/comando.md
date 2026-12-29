@@ -10,3 +10,4 @@ ps aux lista processos, PID numero do processo, pipe entrega saida, grep filtra,
 df -h disco, free -h memoria RAM
 ping testa se site responde, -c quantidade
 systemctl status mostra servico, enabled inicia no boot
+journalctl mostra logs, -n quantidade de linhas
