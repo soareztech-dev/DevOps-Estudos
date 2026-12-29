@@ -8,3 +8,4 @@ ls -l - permissoes r ler w escrever x executar
 chmod muda permissao: u dono g grupo o outros, r ler w escrever x executar, + adiciona - tira
 ps aux lista processos, PID numero do processo, pipe entrega saida, grep filtra, kill PID encerra
 df -h disco, free -h memoria RAM
+ping testa se site responde, -c quantidade
