@@ -13,3 +13,4 @@ systemctl status mostra servico, enabled inicia no boot
 journalctl mostra logs, -n quantidade de linhas
 find procura arquivo pelo nome, ponto pasta atual
 variavel de ambiente guarda valor, cifrao pede o valor
+apt instala programa, git guarda historico dos arquivos
