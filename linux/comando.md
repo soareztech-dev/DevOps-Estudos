@@ -14,3 +14,9 @@ journalctl mostra logs, -n quantidade de linhas
 find procura arquivo pelo nome, ponto pasta atual
 variavel de ambiente guarda valor, cifrao pede o valor
 apt instala programa, git guarda historico dos arquivos
+id mostra usuario e grupos com numeros
+/etc/passwd lista de usuarios, /etc/group lista de grupos
+useradd cria usuario, userdel apaga
+chown muda dono, chown dono:grupo muda os dois
+chmod numero: r vale 4, w vale 2, x vale 1, soma por dono grupo outros
+644 arquivo comum, 755 pasta/programa, 600 so o dono
