@@ -20,3 +20,5 @@ useradd cria usuario, userdel apaga
 chown muda dono, chown dono:grupo muda os dois
 chmod numero: r vale 4, w vale 2, x vale 1, soma por dono grupo outros
 644 arquivo comum, 755 pasta/programa, 600 so o dono
+ln -s cria atalho que quebra se apagar original, ln cria outro nome pro mesmo arquivo
+tar -czf cria pacote, tar -tzf lista, tar -xzf extrai, -C pasta destino
